@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#335749">
+  <meta name="description" content="A fictional retail shopping simulator with virtual checking and credit cards.">
+  <title>PLASS Shopping</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./catalog.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <button id="menu" class="icon-button" aria-label="Open menu">☰</button>
+    <a class="brand" href="#welcome">PLASS Shopping</a>
+    <a class="cart-link" href="#cart" aria-label="Shopping cart">Cart <span id="cartCount">0</span></a>
+  </header>
+  <main id="app" tabindex="-1"><p>Loading catalog…</p></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <footer>PLASS Shopping · Fictional money only</footer>
+</body>
+</html>
